@@ -1,117 +1,237 @@
-# LangChain Chatbot with Google Gemini
+# 🚀 LangChain Practice Projects
 
-A simple AI chatbot built using **LangChain** and **Google Gemini** (`gemini-2.5-flash`). The chatbot accepts user input from the terminal and generates responses using Google's Generative AI model.
+A collection of beginner-friendly LangChain projects built while learning Prompt Engineering, Prompt Templates, and LangChain Expression Language (LCEL) using Google's Gemini models.
 
-## Features
+This repository demonstrates how to build simple yet practical LLM-powered applications using LangChain.
 
-* 🤖 Chat with Google Gemini
-* 🔗 Built using LangChain Expression Language (LCEL)
-* 🔐 Secure API key management with `.env`
-* 💬 Interactive command-line interface
-* 📦 Easy setup with `requirements.txt`
+---
 
-## Project Structure
+## 📌 Projects
+
+### 1. 🤖 AI Chatbot
+
+A simple conversational chatbot built using LangChain and Google Gemini.
+
+#### Features
+- Uses Google Gemini as the LLM
+- Prompt-based conversation
+- Simple LangChain pipeline
+- Beginner-friendly implementation
+
+**Input**
+- User query
+
+**Output**
+- AI-generated response
+
+---
+
+### 2. 📧 Email Generator
+
+Generates professional emails from a given topic.
+
+#### Features
+- Professional email writing
+- Structured email format
+- Formal and natural language generation
+
+**Input**
+- Email topic
+
+**Output**
+- Subject line
+- Greeting
+- Email body
+- Closing
+
+---
+
+### 3. 💻 Code Explainer
+
+Explains source code in a beginner-friendly manner.
+
+#### Features
+- Step-by-step explanation
+- Purpose of the code
+- Variables and functions explained
+- Expected output
+- Beginner tips
+
+**Input**
+- Code snippet
+
+**Output**
+- Human-readable explanation
+
+---
+
+### 4. 📄 Resume Analyzer
+
+Acts as an AI recruiter to analyze resumes for a specific domain.
+
+#### Features
+- Resume summary
+- Key skills extraction
+- Strength analysis
+- Weakness identification
+- Role suitability assessment
+
+**Input**
+- Resume text
+- Target domain
+
+**Output**
+- Resume analysis report
+
+---
+
+## 🛠️ Tech Stack
+
+- Python
+- LangChain
+- LangChain Core
+- Google Gemini API
+- python-dotenv
+
+---
+
+## 📂 Project Structure
 
 ```text
 langchain-chatbot/
-│── app.py
-│── requirements.txt
-│── README.md
-│── .env
-└── venv/
+│
+├── chatbot.py
+├── email_generator.py
+├── code_explainer.py
+├── resume_analyzer.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+└── .env
 ```
 
-## Prerequisites
+---
 
-* Python 3.10 or later
-* A Google AI API key
+## ⚙️ Installation
 
-## Installation
-
-### 1. Clone the repository
+Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/archit-kumar-21/langchain-chatbot.git
+```
+
+Move into the project directory
+
+```bash
 cd langchain-chatbot
 ```
 
-### 2. Create a virtual environment
-
-**Windows**
+Create a virtual environment
 
 ```bash
 python -m venv venv
+```
+
+Activate the virtual environment
+
+### Windows
+
+```bash
 venv\Scripts\activate
 ```
 
-**macOS/Linux**
+### Linux / macOS
 
 ```bash
-python3 -m venv venv
 source venv/bin/activate
 ```
 
-### 3. Install dependencies
+Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Environment Variables
+---
 
-Create a `.env` file in the project root and add your Google AI API key:
+## 🔑 Environment Variables
+
+Create a `.env` file in the project root.
 
 ```env
 GOOGLE_API_KEY=your_google_api_key
 ```
 
-## Running the Application
+---
 
-Start the chatbot by running:
+## ▶️ Running the Projects
 
-```bash
-python app.py
-```
-
-Example:
-
-```text
-You: What is LangChain?
-
-Bot: LangChain is a framework for building applications powered by large language models...
-```
-
-## Technologies Used
-
-* Python
-* LangChain
-* Google Gemini
-* python-dotenv
-
-## Code Overview
-
-The application:
-
-1. Loads environment variables from `.env`.
-2. Initializes the Google Gemini model.
-3. Creates a prompt template using LangChain.
-4. Accepts user input.
-5. Sends the prompt to the LLM.
-6. Prints the generated response.
-
-## Requirements
-
-Install all dependencies with:
+### AI Chatbot
 
 ```bash
-pip install -r requirements.txt
+python chatbot.py
 ```
 
-## License
+### Email Generator
 
-This project is licensed under the MIT License.
+```bash
+python email_generator.py
+```
 
-## Author
+### Code Explainer
+
+```bash
+python code_explainer.py
+```
+
+### Resume Analyzer
+
+```bash
+python resume_analyzer.py
+```
+
+---
+
+## 📚 Concepts Practiced
+
+- Prompt Engineering
+- ChatPromptTemplate
+- Prompt Variables
+- LangChain Expression Language (LCEL)
+- Runnable Chains
+- Google Gemini Integration
+- Environment Variables
+- LLM Configuration
+
+---
+
+## 📦 Requirements
+
+```
+langchain
+langchain-core
+langchain-google-genai
+python-dotenv
+```
+
+---
+
+## 🎯 Learning Goal
+
+This repository is part of my LangChain learning journey. It focuses on understanding the fundamentals of building LLM applications before moving on to advanced topics such as:
+
+- Output Parsers
+- Chains
+- Retrieval-Augmented Generation (RAG)
+- Agents
+- LangGraph
+- Memory
+- Tool Calling
+
+---
+
+## 👨‍💻 Author
 
 **Archit Kumar**
-git
+
+GitHub: https://github.com/archit-kumar-21
